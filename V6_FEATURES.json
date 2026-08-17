@@ -1,0 +1,17 @@
+{
+  "version": "V6",
+  "python_files": 36,
+  "features": [
+    "local occupancy grid",
+    "global map stitching",
+    "ORB + LK camera pose",
+    "target prediction",
+    "dynamic obstacle prediction",
+    "collision forecasting",
+    "grid A*",
+    "receding-horizon discrete MPC",
+    "behavior tree",
+    "YOLO ByteTrack/BoT-SORT adapter",
+    "predictive simulator"
+  ]
+}
